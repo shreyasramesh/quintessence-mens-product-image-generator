@@ -1,0 +1,16 @@
+{
+  "rpm_limit": 475,
+  "rpd_limit": 1900,
+  "rpd_reset_timestamp": 0,
+  "last_updated": 0,
+  "stats": {
+    "total_requests": 0,
+    "current_rpm": 0,
+    "rpm_limit": 475,
+    "current_rpd": 0,
+    "rpd_limit": 1900,
+    "rate_limit_hits": 0,
+    "total_wait_time": 0,
+    "rpd_reset_in_hours": 24
+  }
+}
